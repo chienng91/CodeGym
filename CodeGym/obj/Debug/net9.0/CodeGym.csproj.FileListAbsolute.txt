@@ -1,0 +1,14 @@
+D:\Project\CodeGym\CodeGym\bin\Debug\net9.0\CodeGym.exe
+D:\Project\CodeGym\CodeGym\bin\Debug\net9.0\CodeGym.deps.json
+D:\Project\CodeGym\CodeGym\bin\Debug\net9.0\CodeGym.runtimeconfig.json
+D:\Project\CodeGym\CodeGym\bin\Debug\net9.0\CodeGym.dll
+D:\Project\CodeGym\CodeGym\bin\Debug\net9.0\CodeGym.pdb
+D:\Project\CodeGym\CodeGym\obj\Debug\net9.0\CodeGym.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\CodeGym\CodeGym\obj\Debug\net9.0\CodeGym.AssemblyInfoInputs.cache
+D:\Project\CodeGym\CodeGym\obj\Debug\net9.0\CodeGym.AssemblyInfo.cs
+D:\Project\CodeGym\CodeGym\obj\Debug\net9.0\CodeGym.csproj.CoreCompileInputs.cache
+D:\Project\CodeGym\CodeGym\obj\Debug\net9.0\CodeGym.dll
+D:\Project\CodeGym\CodeGym\obj\Debug\net9.0\refint\CodeGym.dll
+D:\Project\CodeGym\CodeGym\obj\Debug\net9.0\CodeGym.pdb
+D:\Project\CodeGym\CodeGym\obj\Debug\net9.0\CodeGym.genruntimeconfig.cache
+D:\Project\CodeGym\CodeGym\obj\Debug\net9.0\ref\CodeGym.dll

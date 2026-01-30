@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\CodeGym\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4398853E-F81F-48D5-9CFD-CFE44ED2E719}|CodeGym\\CodeGym.csproj|d:\\project\\codegym\\codegym\\day04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4398853E-F81F-48D5-9CFD-CFE44ED2E719}|CodeGym\\CodeGym.csproj|solutionrelative:codegym\\day04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4398853E-F81F-48D5-9CFD-CFE44ED2E719}|CodeGym\\CodeGym.csproj|d:\\project\\codegym\\codegym\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4398853E-F81F-48D5-9CFD-CFE44ED2E719}|CodeGym\\CodeGym.csproj|solutionrelative:codegym\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4398853E-F81F-48D5-9CFD-CFE44ED2E719}|CodeGym\\CodeGym.csproj|d:\\project\\codegym\\codegym\\day02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4398853E-F81F-48D5-9CFD-CFE44ED2E719}|CodeGym\\CodeGym.csproj|solutionrelative:codegym\\day02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4398853E-F81F-48D5-9CFD-CFE44ED2E719}|CodeGym\\CodeGym.csproj|d:\\project\\codegym\\codegym\\day03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4398853E-F81F-48D5-9CFD-CFE44ED2E719}|CodeGym\\CodeGym.csproj|solutionrelative:codegym\\day03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4398853E-F81F-48D5-9CFD-CFE44ED2E719}|CodeGym\\CodeGym.csproj|d:\\project\\codegym\\codegym\\day01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4398853E-F81F-48D5-9CFD-CFE44ED2E719}|CodeGym\\CodeGym.csproj|solutionrelative:codegym\\day01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Day04.cs",
+              "DocumentMoniker": "D:\\Project\\CodeGym\\CodeGym\\Day04.cs",
+              "RelativeDocumentMoniker": "CodeGym\\Day04.cs",
+              "ToolTip": "D:\\Project\\CodeGym\\CodeGym\\Day04.cs",
+              "RelativeToolTip": "CodeGym\\Day04.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:35:57.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Day03.cs",
+              "DocumentMoniker": "D:\\Project\\CodeGym\\CodeGym\\Day03.cs",
+              "RelativeDocumentMoniker": "CodeGym\\Day03.cs",
+              "ToolTip": "D:\\Project\\CodeGym\\CodeGym\\Day03.cs",
+              "RelativeToolTip": "CodeGym\\Day03.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwC0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:14:21.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Day01.cs",
+              "DocumentMoniker": "D:\\Project\\CodeGym\\CodeGym\\Day01.cs",
+              "RelativeDocumentMoniker": "CodeGym\\Day01.cs",
+              "ToolTip": "D:\\Project\\CodeGym\\CodeGym\\Day01.cs",
+              "RelativeToolTip": "CodeGym\\Day01.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T11:35:29.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Day02.cs",
+              "DocumentMoniker": "D:\\Project\\CodeGym\\CodeGym\\Day02.cs",
+              "RelativeDocumentMoniker": "CodeGym\\Day02.cs",
+              "ToolTip": "D:\\Project\\CodeGym\\CodeGym\\Day02.cs",
+              "RelativeToolTip": "CodeGym\\Day02.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T11:33:22.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\CodeGym\\CodeGym\\Program.cs",
+              "RelativeDocumentMoniker": "CodeGym\\Program.cs",
+              "ToolTip": "D:\\Project\\CodeGym\\CodeGym\\Program.cs",
+              "RelativeToolTip": "CodeGym\\Program.cs",
+              "ViewState": "AgIAAAAAAADAuMzxA8YTwA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T10:32:13.939Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
